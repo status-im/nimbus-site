@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@acid-info/docusaurus-og@1.0.4-topic-fix-newsletter-response.1.sha-d8138cb":
-  version "1.0.4-topic-fix-newsletter-response.1.sha-d8138cb"
-  resolved "https://registry.yarnpkg.com/@acid-info/docusaurus-og/-/docusaurus-og-1.0.4-topic-fix-newsletter-response.1.sha-d8138cb.tgz#89d7a6438d8d17e0bd44f6e161e48132aa1a3e0a"
-  integrity sha512-e30dI03oY2HFnEEVCiaLwD/why77iuPKRHqCoZkwHkPmu5Nno1cFtLBgo4IXKUZvw66qRubq0lOV362LxgtplA==
+"@acid-info/docusaurus-og@^1.0.4":
+  version "1.0.4"
+  resolved "https://registry.yarnpkg.com/@acid-info/docusaurus-og/-/docusaurus-og-1.0.4.tgz#878a2eefbecfad2b7f60ef85e4774d0fbb6556ce"
+  integrity sha512-RTbap/bW3IHQp2bTTAmK3nRI9aYWbGPLLlnhwuNbAGU+YqbknDVZJ/LW4fszrMQiSQxCV/VM1Z5xzAVRd5t1Xg==
   dependencies:
     "@docusaurus/core" "3.8.1"
     "@docusaurus/module-type-aliases" "3.8.1"
@@ -19,14 +19,14 @@
     satori "^0.10.1"
     sharp "^0.32.1"
 
-"@acid-info/logos-docusaurus-preset@1.0.4-topic-fix-newsletter-response.1.sha-d8138cb":
-  version "1.0.4-topic-fix-newsletter-response.1.sha-d8138cb"
-  resolved "https://registry.yarnpkg.com/@acid-info/logos-docusaurus-preset/-/logos-docusaurus-preset-1.0.4-topic-fix-newsletter-response.1.sha-d8138cb.tgz#8fea1f942478f37f05b2e3aec5f33124f74f1c91"
-  integrity sha512-IC9a3VInGLVozAZ8vg4tyuisfeeT8v3y7kKOVW/pYpxHlWA9PutzeIPTZgs3i7awq3A83gIzNdLSsomDbOfKEg==
+"@acid-info/logos-docusaurus-preset@^1.0.4":
+  version "1.0.4"
+  resolved "https://registry.yarnpkg.com/@acid-info/logos-docusaurus-preset/-/logos-docusaurus-preset-1.0.4.tgz#f2515dfa995c608508322da10009c6becf4158c1"
+  integrity sha512-HFQUk5i6BMFtXnKvULGFC2a17xNkWmV8JYpJ2jWcsdV0AHAAHlTULDIeHr7hvJK9UJax7R0Mix2M/7ujX5baPw==
   dependencies:
-    "@acid-info/docusaurus-og" "1.0.4-topic-fix-newsletter-response.1.sha-d8138cb"
-    "@acid-info/logos-docusaurus-search-local" "1.0.4-topic-fix-newsletter-response.1.sha-d8138cb"
-    "@acid-info/logos-docusaurus-theme" "1.0.4-topic-fix-newsletter-response.1.sha-d8138cb"
+    "@acid-info/docusaurus-og" "^1.0.4"
+    "@acid-info/logos-docusaurus-search-local" "^1.0.4"
+    "@acid-info/logos-docusaurus-theme" "^1.0.4"
     "@docusaurus/core" "3.8.1"
     "@docusaurus/module-type-aliases" "3.8.1"
     "@docusaurus/preset-classic" "3.8.1"
@@ -40,10 +40,10 @@
     lodash "^4.17.21"
     node-fetch "2"
 
-"@acid-info/logos-docusaurus-search-local@1.0.4-topic-fix-newsletter-response.1.sha-d8138cb":
-  version "1.0.4-topic-fix-newsletter-response.1.sha-d8138cb"
-  resolved "https://registry.yarnpkg.com/@acid-info/logos-docusaurus-search-local/-/logos-docusaurus-search-local-1.0.4-topic-fix-newsletter-response.1.sha-d8138cb.tgz#c5784b491b5c20cf89caf62036d11830f7c12418"
-  integrity sha512-RBV5W/5JG3mra6Kkxj37iRsU2ZFMAvEvDeerkMl3uXTfMZx57CeJ/ztPE6WvTc0rEOeKMhv+rLVx3RMFZeypNA==
+"@acid-info/logos-docusaurus-search-local@^1.0.4":
+  version "1.0.4"
+  resolved "https://registry.yarnpkg.com/@acid-info/logos-docusaurus-search-local/-/logos-docusaurus-search-local-1.0.4.tgz#a08b58bc96bcf4c3563803d7c7b6665df5b5f681"
+  integrity sha512-0vPZu1bYWvDdEFaHlDusMafVs3VUQNaIDkVlZ1pP2l1YgG7lfOnKFqxkrxTMqqdKpNlV7BLOwyOvzYbmWDEQAw==
   dependencies:
     "@docusaurus/core" "3.8.1"
     "@docusaurus/module-type-aliases" "3.8.1"
@@ -54,12 +54,12 @@
     "@easyops-cn/docusaurus-search-local" "0.49.2"
     lodash "^4.17.21"
 
-"@acid-info/logos-docusaurus-theme@1.0.4-topic-fix-newsletter-response.1.sha-d8138cb":
-  version "1.0.4-topic-fix-newsletter-response.1.sha-d8138cb"
-  resolved "https://registry.yarnpkg.com/@acid-info/logos-docusaurus-theme/-/logos-docusaurus-theme-1.0.4-topic-fix-newsletter-response.1.sha-d8138cb.tgz#8e0f98b819355c26d85f2547658fedf0f6beb7d3"
-  integrity sha512-f2RvRvnbzQIRodbeRfwzKN2izpBArSKAD+YZHIPN6yY0emkwMVCt9WtTtAhqvvOdZ38z4CYOmEBj5pLIPv1mZg==
+"@acid-info/logos-docusaurus-theme@^1.0.4":
+  version "1.0.4"
+  resolved "https://registry.yarnpkg.com/@acid-info/logos-docusaurus-theme/-/logos-docusaurus-theme-1.0.4.tgz#b3365331f64c2d6c708da9d58a8d87d5f0e52ddf"
+  integrity sha512-x4FxsRY5siDFalzZQkqJb80mcwsC6zK1Ouyt0tAjmT3KDypwwU6eLEymOId9LHQC7eRXRe6nGqf7fxZSdb89Bw==
   dependencies:
-    "@acid-info/docusaurus-og" "1.0.4-topic-fix-newsletter-response.1.sha-d8138cb"
+    "@acid-info/docusaurus-og" "^1.0.4"
     "@acid-info/lsd-react" "0.2.0-beta.2"
     "@docusaurus/core" "3.8.1"
     "@docusaurus/mdx-loader" "3.8.1"
